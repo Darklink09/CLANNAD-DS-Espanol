@@ -1,0 +1,14 @@
+Código de FFmpeg y LAME
+
+La página usa partes de FFmpeg 6.1.1 y LAME 3.100, que tienen licencia LGPL.
+Van juntas en un módulo aparte (medios.wasm, dentro de index.html), con su
+propia memoria. Aquí está todo lo necesario para compilarlo de nuevo, también
+con versiones cambiadas de esas bibliotecas, y ponerlo en la página.
+
+ffmpeg-6.1.1.tar.xz   Código de FFmpeg 6.1.1, sin cambios. https://ffmpeg.org
+lame-3.100.tar.gz     Código de LAME 3.100, sin cambios. https://lame.sourceforge.io
+config.h              Configuración de LAME para WebAssembly.
+medios.c              Unión entre la página y las dos bibliotecas (LGPL 2.1 o
+                      posterior).
+construir.sh          Compila el módulo. Al principio dice qué necesita.
+reemplazar.py         Pone el módulo nuevo en index.html.

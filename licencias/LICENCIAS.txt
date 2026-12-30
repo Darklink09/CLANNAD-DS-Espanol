@@ -1,0 +1,24 @@
+Programas y letras de otros autores. Los textos completos están en esta carpeta.
+
+En la página:
+- FFmpeg 6.1.1 (videos y dos canciones de PSP) y LAME 3.100 (música): LGPL 2.1
+  o posterior y LGPL 2 o posterior. Van en un módulo aparte; su código y cómo
+  compilarlo están en la carpeta "terceros".
+- Opus 1.5.2 (voces): BSD. https://opus-codec.org
+- LibAtrac9, de Alex Barney (audio de PS Vita): MIT.
+  https://github.com/Thealexbarney/LibAtrac9
+- LZ4, de Yann Collet: BSD. https://github.com/lz4/lz4
+- dlmalloc, de Doug Lea: dominio público (CC0).
+- musl y wasi-libc (MIT), y libc++ de LLVM (Apache 2.0 con excepciones de LLVM).
+  Vienen con el compilador Zig. https://ziglang.org
+- Letra: Zen Maru Gothic (OFL).
+
+En la ROM:
+- BlocksDS y libnds: zlib. El arranque (crt0) tiene licencia MPL 2.0 y su código
+  está en https://codeberg.org/blocksds/sdk/src/branch/master/sys/crts
+- picolibc: BSD y parecidas. https://github.com/picolibc/picolibc
+- pvmp3, de PacketVideo y The Android Open Source Project (música): Apache 2.0.
+  Con cambios de Darklink09 para que vaya más rápido en la DS.
+- PL_MPEG, de Dominic Szablewski (base de los videos): MIT. https://phoboslab.org
+- Opus 1.5.2 (voces): BSD.
+- Letras: M PLUS Rounded 1c, Klee One y Open Sans (OFL), y DejaVu.
